@@ -1,17 +1,27 @@
-// app/check/page.tsx (or page.jsx)
-"use client";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Services from "./components/Services";
+import About from "./components/About";
+import Process from "./components/Process";
+import Stats from "./components/Stats";
+import Testimonials from "./components/Testimonials";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
-export default function TailwindCheck() {
+export default function Home() {
   return (
-    <div className="bg-gray-100 flex items-center justify-center h-screen">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold text-blue-500">
-          Tailwind is working!
-        </h1>
-        <p className="text-lg text-gray-700">
-          If you see this styled text, Tailwind is installed correctly.
-        </p>
-      </div>
-    </div>
+    <>
+      <Navbar />
+      <main>
+        <Hero />
+        <Services />
+        <About />
+        <Process />
+        <Stats />
+        <Testimonials />
+        <Contact />
+      </main>
+      <Footer />
+    </>
   );
 }
